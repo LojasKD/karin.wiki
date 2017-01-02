@@ -1,6 +1,6 @@
 # Bem-vindo ao karin wiki!
 
-> **Atenção**: Esse projeto requer [NodeJS](https://nodejs.org/en/) 6 ou superior, e o [GulpJS](http://gulpjs.com/) instalados global em sua máquina.
+> **Atenção**: Esse projeto requer [NodeJS](https://nodejs.org/en/) 6 ou superior, e o [GulpJS](http://gulpjs.com/) instalado globalmente em sua máquina.
 
 ## Instalação
 
