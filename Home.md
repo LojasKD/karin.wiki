@@ -1,1 +1,4 @@
-## Bem vindo ao karin wiki!
+## Documentação
+
+Aqui esta a documentação do Karin.
+
