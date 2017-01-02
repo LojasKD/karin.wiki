@@ -1,5 +1,3 @@
-# Instalação
-
 > **Atenção**: Esse projeto requer [NodeJS](https://nodejs.org/en/) 6 ou superior, e o [GulpJS](http://gulpjs.com/) instalado globalmente em sua máquina.
 
 #### Via node
